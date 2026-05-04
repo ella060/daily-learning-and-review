@@ -1,0 +1,7 @@
+Initial commit: Daily English learning app
+
+- React + Vite + TailwindCSS app for daily English learning
+- Features: AI news, bedtime reading, word review, daily reflection
+- Voice input support for reflection
+- Notion auto-sync support
+- Warm, minimalist design with dark mode
